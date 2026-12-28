@@ -1,4 +1,4 @@
-namespace ConsoleCalc.WinForms;
+namespace GUICalc;
 
 internal static class Program
 {
