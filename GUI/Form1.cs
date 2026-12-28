@@ -1,8 +1,8 @@
 using System.Globalization;
 
-namespace ConsoleCalc.WinForms;
+namespace GUICalc;
 
-public sealed class Form1 : Form
+public partial class Form1 : Form
 {
     private readonly TextBox _txtA = new() { PlaceholderText = "a", Width = 110 };
     private readonly ComboBox _cmbOp = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 60 };
@@ -15,7 +15,7 @@ public sealed class Form1 : Form
 
     public Form1()
     {
-        Text = "NothingOrNo Labs // ConsoleCalc (WinForms)";
+        Text = "NothingOrNo Labs // GUICalc";
         Width = 520;
         Height = 360;
         StartPosition = FormStartPosition.CenterScreen;
